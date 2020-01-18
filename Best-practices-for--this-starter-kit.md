@@ -1,4 +1,4 @@
-This starter kit should contain as few items as possible.
+This starter kit should contain as few items as possible. For this reason, the files we want as part of this repo are explicitly allowed in the `.gitignore`.
 
 Each file in this starter kit should be treated as something an individual site that clones it might overwrite.
 
