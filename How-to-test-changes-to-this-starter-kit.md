@@ -7,6 +7,8 @@ Make sure your composer knows about this private repo:
 composer config -g repositories.United-Philanthropy-Forum/km-starter-kit git git@github.com:United-Philanthropy-Forum/km-starter-kit
 ```
 
+## Each time:
+Build a new site using the branch:
 ```
 terminus build:project:create --team='United Philanthropy Forum' --org='United-Philanthropy-Forum' --visibility='private' --stability=dev "united-philanthropy-forum/km-starter-kit:dev-[the-branch]  [the-new-project]
 ```
