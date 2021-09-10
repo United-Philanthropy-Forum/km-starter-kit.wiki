@@ -14,6 +14,8 @@ git config --global init.defaultBranch main
 ```
 
 ## Each time:
+Make sure you're running the correct version of php on your machine. As of the merge of https://github.com/United-Philanthropy-Forum/km-collaborative/pull/713 that's 7.4 (otherwise it's 7.3).
+
 Build a new site using the branch:
 ```
 terminus build:project:create --team='United Philanthropy Forum' --org='United-Philanthropy-Forum' --visibility='private' --stability=dev "united-philanthropy-forum/km-starter-kit:dev-[the-branch]  [the-new-project]
