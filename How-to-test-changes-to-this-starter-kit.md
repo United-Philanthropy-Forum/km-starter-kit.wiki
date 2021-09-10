@@ -7,6 +7,12 @@ Make sure your composer knows about this private repo:
 composer config -g repositories.United-Philanthropy-Forum/km-starter-kit git git@github.com:United-Philanthropy-Forum/km-starter-kit
 ```
 
+Set the default branch on new repos you create to "main"
+
+```
+git config --global init.defaultBranch main
+```
+
 ## Each time:
 Build a new site using the branch:
 ```
