@@ -55,15 +55,11 @@ DRUSH_OPTIONS_URI="https://web.GITHUBREPONAME.localhost"
         "files": ["load.environment.php"]
     },
 ```
-- [ ] Removed the end of “example.settings.local.php” that includes manual-database config stuff, now handled by dotenv/robo. 
+- [ ] Removed the end of “example.settings.local.php” that includes manual-database config stuff, now handled by dotenv. 
 
------
+### Initialize your theme
+- [ ] Create a new theme at themes/custom/ (a clone of an existing KMC site theme may be a good starting point, or a copy of thinkshout's custom motif theme)
+- [ ] Update the compile-code script in composer.json to point to your theme instead of the kmc base theme.
+- [ ] Enable your theme, set it as default, and export your configuration to commit that change.
 
-
-
-- Visit configuration -> development -> configuration sync -> export and download an archive of the installation
-- Create a backup of the pantheon database and download it for your local setup
-- Setup the site. Extract the configuration archive into "../config" or where-ever you are going to install your configuration.
-- Add dev modules: `composer require drupal/config_suite drupal/console drupal/drupal-extension drupal/stage_file_proxy cweagans/composer-patches --dev`
-- Initialize `web/sites/default/services.config.yml` by copying `web/sites/default/example.services.config.yml`
-- Enable the config_suite and config_split modules. Create a split that makes config_suite (and any other dev modules you want) only enable locally.
+- [ ] Change the "compile-code" script in composer.json to target your theme.
