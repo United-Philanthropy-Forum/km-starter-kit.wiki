@@ -56,10 +56,10 @@ DRUSH_OPTIONS_URI="https://web.GITHUBREPONAME.localhost"
     },
 ```
 - [ ] Removed the end of “example.settings.local.php” that includes manual-database config stuff, now handled by dotenv. 
+- [ ] Copy `web/sites/default/default.services.pantheon.preproduction.yml` to `web/sites/default/services.pantheon.preproduction.yml`
 
 ### Initialize your theme
 - [ ] Create a new theme at themes/custom/ (a clone of an existing KMC site theme may be a good starting point, or a copy of thinkshout's custom motif theme)
 - [ ] Update the compile-code script in composer.json to point to your theme instead of the kmc base theme.
 - [ ] Enable your theme, set it as default, and export your configuration to commit that change.
-
 - [ ] Change the "compile-code" script in composer.json to target your theme.
