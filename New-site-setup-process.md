@@ -8,6 +8,8 @@ After following the Readme instructions for initializing a new site, you should 
 With that scaffold, you need to take some addition steps to get the site ready for development. The first of those are covered in the Readme under "Initial site setup". After you have followed those stops, you should have a local copy of the site with the base KMC configuration installed, and have that version of the site uploaded to Pantheon's "dev" environment.
 
 ### Developer setup
+- [ ] Populate the README with links to related dev tools, setup instructions, etc. Basing this on a copy from another recent site build is helpful.
+
 ThinkShout has some automation tools they use for site development. You are welcome to use these, but non-ThinkShout orgs or developers may not want to complicate their lives by using these. In that case, the "traditional" setup steps should be followed.
 
 #### Traditional
