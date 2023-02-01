@@ -9,6 +9,7 @@ With that scaffold, you need to take some addition steps to get the site ready f
 
 ### Developer setup
 - [ ] Populate the README with links to related dev tools, setup instructions, etc. Basing this on a copy from another recent site build is helpful.
+- [ ] Update the informational parts of composer.json (name/description/homepage). Consider adding a "revision" or "version" key in here to track releases -- you can change this after each deployment on the "develop" branch and open a new pr from develop -> main to pull in new feature work to a shared multidev and collect your release features.
 
 ThinkShout has some automation tools they use for site development. You are welcome to use these, but non-ThinkShout orgs or developers may not want to complicate their lives by using these. In that case, the "traditional" setup steps should be followed.
 
@@ -60,3 +61,7 @@ DRUSH_OPTIONS_URI="https://web.GITHUBREPONAME.localhost"
 - [ ] Update the compile-code script in composer.json to point to your theme instead of the kmc base theme.
 - [ ] Enable your theme, set it as default, and export your configuration to commit that change.
 - [ ] Change the "compile-code" script in composer.json to target your theme.
+
+### Install commonly used modules
+- Tidy local tasks -- pull the view/edit local task tabs into a pop-out drawer so it doesn't disrupt the page theme. `composer require drupal/tidy_local_tasks`
+
