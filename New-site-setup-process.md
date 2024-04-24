@@ -4,6 +4,7 @@ The Readme provides instructions for establing a new site with a Github Reposito
 Here's a video series walking you through this process in more detail:
 
 1) [Create the project](https://www.loom.com/share/afa0b23696ee49a1993af6e123bf99cb?sid=329437da-bc9d-498d-bd29-cb1888b2e25b)
+
 1.5) (missing in video) -- Rename the default git branch to "main" in your github repository.
 2) [First installation](https://www.loom.com/share/1c1dd066d78047e499c3c72ec6ba81e6?sid=f726c1cd-0e54-4607-ab87-759adaa0656d)
 3) [Enabling KMC Modules](https://www.loom.com/share/d67aa811964f4978b35506da9121b58d?sid=0a768820-579e-4962-bc7e-ea3c2addb5c4)
