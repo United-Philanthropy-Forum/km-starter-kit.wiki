@@ -1,4 +1,16 @@
-After following the Readme instructions for initializing a new site, you should have the following:
+### Initializing a new site
+The Readme provides instructions for establing a new site with a Github Repository, Pantheon site, and Circle integration between the two.
+
+Here's a video series walking you through this process in more detail:
+
+1. [Create the project](https://www.loom.com/share/afa0b23696ee49a1993af6e123bf99cb?sid=329437da-bc9d-498d-bd29-cb1888b2e25b)
+2. [First installation](https://www.loom.com/share/1c1dd066d78047e499c3c72ec6ba81e6?sid=f726c1cd-0e54-4607-ab87-759adaa0656d)
+3. [Enabling KMC Modules](https://www.loom.com/share/d67aa811964f4978b35506da9121b58d?sid=0a768820-579e-4962-bc7e-ea3c2addb5c4)
+4. [kmc_config_part2 & solr](https://www.loom.com/share/bbf33326c6034dea817babe7e75a5622?sid=58278ba4-08fb-4d41-a3c8-2fca2245856c)
+5. [Finishing up](https://www.loom.com/share/5ad5656382bf41388efd6c36254aca7c?sid=b4355a94-ce6f-4705-8644-648376b22580)
+
+
+After following the Readme instructions (or the videos above) for initializing a new site, you should have the following:
 
 1. A Github repo for your new Drupal site, with working circle configs, pulling in the km_collaborative profile via composer.
 2. A Pantheon site that can be updated by pushing changes to your Github repository's "main" branch.
