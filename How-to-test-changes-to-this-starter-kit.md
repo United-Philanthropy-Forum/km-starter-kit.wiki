@@ -14,7 +14,7 @@ If you're updating this starter kit and want to test that everything still works
   ```
 
 ## Each time:
-* Make sure you're running the correct version of php on your machine. As of the merge of https://github.com/United-Philanthropy-Forum/km-collaborative/pull/713 that's 7.4 (otherwise it's 7.3).
+* Make sure you're running the correct version of php on your machine. You can get that by looking at the "php" version on https://github.com/United-Philanthropy-Forum/km-collaborative/blob/main/assets/pantheon.yml
 
 * Build a new site using the branch:
   ```
